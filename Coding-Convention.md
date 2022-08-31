@@ -1,6 +1,6 @@
 ### eslint
 
-```
+```json
 {
   "env": {
     "browser": true,
@@ -37,7 +37,7 @@
 
 ### prettier
 
-```
+```js
 module.exports = {
   arrowParens: 'avoid',
   parser: 'typescript',
