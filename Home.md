@@ -24,9 +24,16 @@ Best Practice란 팀원 내에서 ‘가장 잘한 과제를 뽑는 것’이 �
 
 <img width="667" alt="image" src="https://user-images.githubusercontent.com/85447054/187652824-ce4019b0-509b-42e5-abf5-d1d6740e7acf.png">
 
-코드 리뷰 한 내용을 취합하여 노션에 정리했고, 회의를 통해 공유하고 best practice를 산출하는 데 있어 많은 노력을 기울였습니다.
+코드 리뷰 한 내용을 취합하여 노션에 정리했고,
+
+회의를 통해 공유하고 best practice를 산출하는 데 있어 많은 노력을 기울였습니다.
 
 ### 3. 추가 개발이 필요한 부분에 대해 각자 아이디어를 냈고, 이를 반영하였습니다.
 
+<img width="705" alt="image" src="https://user-images.githubusercontent.com/85447054/187653769-50de818f-e53e-43d9-b733-6671837d04b4.png">
+
+음성 회의를 통해, 실시간으로 피드백 내용을 기록하고 공유하였습니다.
 
 ### 4. 팀원끼리 업무를 분담하여 추가 개발을 하여 과제를 마무리 하였습니다.
+
+개발 완료 후 리포지토리 URL 삽입 예정
