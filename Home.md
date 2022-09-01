@@ -70,8 +70,13 @@ API를 폴더에 담아 뷰와 기능을 분리하여 개발하였기 때문에,
 
 이를 반영해 Class 형태의 API 모듈을 만들어 기존 코드와 결합하였고, 더욱 깔끔하고 효율적인 코드를 작성할 수 있었습니다.
 
-### 3) 다음은 저희 과제 리포지토리입니다!
+## 5. 1팀의 Best Practice!
 
+👉 [Best Practice 바로 가기](https://github.com/wanted-fe-6/wanted-pre-onboarding-fe-6-1-1)
+
+README에 저희 1팀의 과제 데모 영상과 배포 내용이 담겨 있습니다.
+
+그럼, 즐겁게 감상해 주세요! 🤗
 
 
 
